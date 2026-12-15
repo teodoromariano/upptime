@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 990,
+      "2026-12-15": 1145,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -505,10 +505,10 @@
     "slug": "encompass-production",
     "status": "down",
     "uptime": "99.75%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "98.75%",
-    "uptimeYear": "98.81%",
+    "uptimeDay": "89.23%",
+    "uptimeWeek": "98.46%",
+    "uptimeMonth": "98.39%",
+    "uptimeYear": "98.78%",
     "time": 201,
     "timeDay": 0,
     "timeWeek": 217,
@@ -562,7 +562,7 @@
       "2026-10-21": 143,
       "2026-10-26": 407,
       "2026-11-29": 548,
-      "2026-12-15": 1
+      "2026-12-15": 155
     }
   },
   {
