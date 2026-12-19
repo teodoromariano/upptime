@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 518,
+      "2026-12-19": 876,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -396,7 +396,7 @@
     "uptimeYear": "97.29%",
     "time": 805,
     "timeDay": 1115,
-    "timeWeek": 987,
+    "timeWeek": 1114,
     "timeMonth": 1070,
     "timeYear": 817,
     "dailyMinutesDown": {
@@ -475,7 +475,7 @@
     "uptimeYear": "100.00%",
     "time": 747,
     "timeDay": 885,
-    "timeWeek": 562,
+    "timeWeek": 625,
     "timeMonth": 588,
     "timeYear": 735,
     "dailyMinutesDown": {}
@@ -493,7 +493,7 @@
     "uptimeYear": "100.00%",
     "time": 181,
     "timeDay": 484,
-    "timeWeek": 238,
+    "timeWeek": 270,
     "timeMonth": 265,
     "timeYear": 221,
     "dailyMinutesDown": {}
@@ -503,17 +503,17 @@
     "url": "https://BE799583.ea.elliemae.net",
     "icon": "https://icons.duckduckgo.com/ip3/be799583.ea.elliemae.net.ico",
     "slug": "encompass-production",
-    "status": "down",
-    "uptime": "99.73%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "93.35%",
-    "uptimeMonth": "97.22%",
-    "uptimeYear": "98.68%",
-    "time": 200,
-    "timeDay": 142,
-    "timeWeek": 183,
-    "timeMonth": 187,
-    "timeYear": 200,
+    "status": "up",
+    "uptime": "99.71%",
+    "uptimeDay": "75.14%",
+    "uptimeWeek": "89.80%",
+    "uptimeMonth": "96.40%",
+    "uptimeYear": "98.62%",
+    "time": 199,
+    "timeDay": 135,
+    "timeWeek": 172,
+    "timeMonth": 185,
+    "timeYear": 199,
     "dailyMinutesDown": {
       "2026-07-11": 50,
       "2026-07-12": 53,
@@ -564,7 +564,7 @@
       "2026-11-29": 548,
       "2026-12-16": 220,
       "2026-12-15": 450,
-      "2026-12-19": 0
+      "2026-12-19": 358
     }
   },
   {
@@ -580,7 +580,7 @@
     "uptimeYear": "99.88%",
     "time": 467,
     "timeDay": 553,
-    "timeWeek": 399,
+    "timeWeek": 406,
     "timeMonth": 398,
     "timeYear": 453,
     "dailyMinutesDown": {
