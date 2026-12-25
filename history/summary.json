@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 1336,
+      "2026-12-25": 156,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -379,8 +380,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -396,9 +396,9 @@
     "uptimeYear": "97.29%",
     "time": 806,
     "timeDay": 116,
-    "timeWeek": 865,
+    "timeWeek": 881,
     "timeMonth": 964,
-    "timeYear": 822,
+    "timeYear": 823,
     "dailyMinutesDown": {
       "2026-04-21": 36,
       "2026-04-26": 97,
@@ -475,9 +475,9 @@
     "uptimeYear": "100.00%",
     "time": 745,
     "timeDay": 92,
-    "timeWeek": 655,
+    "timeWeek": 638,
     "timeMonth": 572,
-    "timeYear": 731,
+    "timeYear": 730,
     "dailyMinutesDown": {}
   },
   {
@@ -493,7 +493,7 @@
     "uptimeYear": "100.00%",
     "time": 183,
     "timeDay": 21,
-    "timeWeek": 290,
+    "timeWeek": 291,
     "timeMonth": 253,
     "timeYear": 223,
     "dailyMinutesDown": {}
@@ -503,16 +503,16 @@
     "url": "https://BE799583.ea.elliemae.net",
     "icon": "https://icons.duckduckgo.com/ip3/be799583.ea.elliemae.net.ico",
     "slug": "encompass-production",
-    "status": "down",
-    "uptime": "99.71%",
-    "uptimeDay": "97.64%",
-    "uptimeWeek": "95.23%",
-    "uptimeMonth": "96.12%",
-    "uptimeYear": "98.59%",
+    "status": "up",
+    "uptime": "99.70%",
+    "uptimeDay": "79.61%",
+    "uptimeWeek": "92.65%",
+    "uptimeMonth": "95.53%",
+    "uptimeYear": "98.54%",
     "time": 199,
-    "timeDay": 227,
-    "timeWeek": 160,
-    "timeMonth": 186,
+    "timeDay": 178,
+    "timeWeek": 166,
+    "timeMonth": 184,
     "timeYear": 199,
     "dailyMinutesDown": {
       "2026-07-11": 50,
@@ -566,7 +566,8 @@
       "2026-12-15": 450,
       "2026-12-19": 358,
       "2026-12-20": 89,
-      "2026-12-24": 34
+      "2026-12-24": 138,
+      "2026-12-25": 156
     }
   },
   {
@@ -582,7 +583,7 @@
     "uptimeYear": "99.88%",
     "time": 465,
     "timeDay": 258,
-    "timeWeek": 426,
+    "timeWeek": 422,
     "timeMonth": 378,
     "timeYear": 452,
     "dailyMinutesDown": {
