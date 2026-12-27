@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 138,
+      "2026-12-27": 304,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -395,10 +395,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.29%",
     "time": 804,
-    "timeDay": 565,
+    "timeDay": 1036,
     "timeWeek": 792,
-    "timeMonth": 940,
-    "timeYear": 824,
+    "timeMonth": 937,
+    "timeYear": 825,
     "dailyMinutesDown": {
       "2026-04-21": 36,
       "2026-04-26": 97,
@@ -474,9 +474,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 743,
-    "timeDay": 532,
+    "timeDay": 963,
     "timeWeek": 605,
-    "timeMonth": 586,
+    "timeMonth": 588,
     "timeYear": 731,
     "dailyMinutesDown": {}
   },
@@ -492,9 +492,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 184,
-    "timeDay": 226,
+    "timeDay": 430,
     "timeWeek": 274,
-    "timeMonth": 260,
+    "timeMonth": 261,
     "timeYear": 225,
     "dailyMinutesDown": {}
   },
@@ -505,10 +505,10 @@
     "slug": "encompass-production",
     "status": "up",
     "uptime": "99.69%",
-    "uptimeDay": "78.19%",
-    "uptimeWeek": "93.97%",
-    "uptimeMonth": "94.81%",
-    "uptimeYear": "98.48%",
+    "uptimeDay": "88.34%",
+    "uptimeWeek": "94.11%",
+    "uptimeMonth": "94.84%",
+    "uptimeYear": "98.49%",
     "time": 199,
     "timeDay": 191,
     "timeWeek": 173,
@@ -568,8 +568,7 @@
       "2026-12-20": 89,
       "2026-12-24": 138,
       "2026-12-25": 156,
-      "2026-12-26": 300,
-      "2026-12-27": 14
+      "2026-12-26": 300
     }
   },
   {
@@ -584,9 +583,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.88%",
     "time": 462,
-    "timeDay": 378,
+    "timeDay": 579,
     "timeWeek": 390,
-    "timeMonth": 386,
+    "timeMonth": 384,
     "timeYear": 452,
     "dailyMinutesDown": {
       "2026-05-21": 211,
