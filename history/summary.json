@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/cascadeloans.dincloud.com.ico",
     "slug": "cascade-loans-din-cloud",
     "status": "down",
-    "uptime": "25.02%",
+    "uptime": "25.01%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 304,
+      "2026-12-28": 210,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -379,8 +380,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -394,11 +394,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.29%",
-    "time": 804,
-    "timeDay": 1036,
-    "timeWeek": 792,
-    "timeMonth": 937,
-    "timeYear": 825,
+    "time": 805,
+    "timeDay": 1096,
+    "timeWeek": 804,
+    "timeMonth": 942,
+    "timeYear": 826,
     "dailyMinutesDown": {
       "2026-04-21": 36,
       "2026-04-26": 97,
@@ -474,9 +474,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 743,
-    "timeDay": 963,
-    "timeWeek": 605,
-    "timeMonth": 588,
+    "timeDay": 754,
+    "timeWeek": 603,
+    "timeMonth": 593,
     "timeYear": 731,
     "dailyMinutesDown": {}
   },
@@ -491,11 +491,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 184,
-    "timeDay": 430,
-    "timeWeek": 274,
-    "timeMonth": 261,
-    "timeYear": 225,
+    "time": 185,
+    "timeDay": 414,
+    "timeWeek": 284,
+    "timeMonth": 266,
+    "timeYear": 226,
     "dailyMinutesDown": {}
   },
   {
@@ -503,17 +503,17 @@
     "url": "https://BE799583.ea.elliemae.net",
     "icon": "https://icons.duckduckgo.com/ip3/be799583.ea.elliemae.net.ico",
     "slug": "encompass-production",
-    "status": "up",
+    "status": "down",
     "uptime": "99.69%",
-    "uptimeDay": "88.34%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "94.11%",
     "uptimeMonth": "94.84%",
     "uptimeYear": "98.49%",
-    "time": 199,
-    "timeDay": 191,
-    "timeWeek": 173,
-    "timeMonth": 179,
-    "timeYear": 199,
+    "time": 198,
+    "timeDay": 49,
+    "timeWeek": 166,
+    "timeMonth": 176,
+    "timeYear": 198,
     "dailyMinutesDown": {
       "2026-07-11": 50,
       "2026-07-12": 53,
@@ -568,7 +568,8 @@
       "2026-12-20": 89,
       "2026-12-24": 138,
       "2026-12-25": 156,
-      "2026-12-26": 300
+      "2026-12-26": 300,
+      "2026-12-28": 0
     }
   },
   {
@@ -583,9 +584,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.88%",
     "time": 462,
-    "timeDay": 579,
-    "timeWeek": 390,
-    "timeMonth": 384,
+    "timeDay": 501,
+    "timeWeek": 399,
+    "timeMonth": 388,
     "timeYear": 452,
     "dailyMinutesDown": {
       "2026-05-21": 211,
