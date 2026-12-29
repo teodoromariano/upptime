@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 279,
+      "2026-12-29": 397,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -504,11 +504,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/be799583.ea.elliemae.net.ico",
     "slug": "encompass-production",
     "status": "down",
-    "uptime": "99.67%",
+    "uptime": "99.66%",
     "uptimeDay": "68.82%",
-    "uptimeWeek": "88.97%",
+    "uptimeWeek": "87.80%",
     "uptimeMonth": "93.74%",
-    "uptimeYear": "98.39%",
+    "uptimeYear": "98.36%",
     "time": 198,
     "timeDay": 147,
     "timeWeek": 154,
@@ -570,7 +570,7 @@
       "2026-12-25": 156,
       "2026-12-26": 300,
       "2026-12-28": 519,
-      "2026-12-29": 0
+      "2026-12-29": 118
     }
   },
   {
