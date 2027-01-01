@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 363,
+      "2027-01-01": 738,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -397,7 +397,7 @@
     "time": 817,
     "timeDay": 1413,
     "timeWeek": 957,
-    "timeMonth": 1008,
+    "timeMonth": 994,
     "timeYear": 829,
     "dailyMinutesDown": {
       "2026-04-21": 36,
@@ -494,7 +494,7 @@
     "time": 186,
     "timeDay": 117,
     "timeWeek": 270,
-    "timeMonth": 267,
+    "timeMonth": 264,
     "timeYear": 228,
     "dailyMinutesDown": {}
   },
@@ -503,15 +503,15 @@
     "url": "https://BE799583.ea.elliemae.net",
     "icon": "https://icons.duckduckgo.com/ip3/be799583.ea.elliemae.net.ico",
     "slug": "encompass-production",
-    "status": "down",
-    "uptime": "99.62%",
-    "uptimeDay": "51.86%",
-    "uptimeWeek": "80.11%",
-    "uptimeMonth": "92.20%",
-    "uptimeYear": "98.16%",
+    "status": "up",
+    "uptime": "99.61%",
+    "uptimeDay": "25.88%",
+    "uptimeWeek": "76.39%",
+    "uptimeMonth": "91.35%",
+    "uptimeYear": "98.09%",
     "time": 274,
-    "timeDay": 19944,
-    "timeWeek": 2613,
+    "timeDay": 10021,
+    "timeWeek": 2333,
     "timeMonth": 735,
     "timeYear": 274,
     "dailyMinutesDown": {
@@ -571,7 +571,7 @@
       "2026-12-26": 300,
       "2026-12-28": 519,
       "2026-12-29": 494,
-      "2027-01-01": 337,
+      "2027-01-01": 711,
       "2026-12-31": 356
     }
   },
@@ -589,7 +589,7 @@
     "time": 460,
     "timeDay": 301,
     "timeWeek": 393,
-    "timeMonth": 383,
+    "timeMonth": 388,
     "timeYear": 451,
     "dailyMinutesDown": {
       "2026-05-21": 211,
